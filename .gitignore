@@ -1,0 +1,4 @@
+*.txt
+Videos/
+.DS_Store
+Thumbs.db

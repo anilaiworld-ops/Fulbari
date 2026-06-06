@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquire &mdash; The Fulbari Resort &amp; Spa, Pokhara</title>
+  <meta name="description" content="Contact The Fulbari Resort & Spa in Pokhara, Nepal. Send an enquiry for reservations, events, weddings or general information. Our team responds within 24 hours.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    /* Enquire page overrides */
+    .hero--half .hero__overlay {
+      background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.55) 100%);
+    }
+    .enquire-body { background: #1a1a1a; }
+  </style>
+</head>
+<body class="enquire-body">
+
+  <!-- Navigation -->
+  <nav class="nav scrolled">
+    <a href="index.html" class="nav__logo">
+      <img src="Fulbari_Resort_Photos/Logo_3.jpg" alt="The Fulbari Resort & Spa">
+    </a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+      <li><a href="dining.html">Dining</a></li>
+      <li><a href="spa.html">Spa &amp; Wellness</a></li>
+      <li><a href="golf.html">Golf &amp; Activities</a></li>
+      <li><a href="resort.html">The Resort</a></li>
+      <li><a href="enquire.html">Enquire</a></li>
+    </ul>
+    <button class="nav__hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__mobile" role="navigation">
+    <button class="nav__mobile-close" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms &amp; Suites</a>
+    <a href="dining.html">Dining</a>
+    <a href="spa.html">Spa &amp; Wellness</a>
+    <a href="golf.html">Golf &amp; Activities</a>
+    <a href="resort.html">The Resort</a>
+    <a href="enquire.html">Enquire</a>
+  </div>
+
+  <!-- Hero (half-height) -->
+  <section class="hero hero--half">
+    <img class="hero__img" src="Fulbari_Resort_Photos/15_View.jpg" alt="Views from The Fulbari Resort, Pokhara">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__sub">Contact Us</p>
+      <h1 class="hero__page-title">Enquire</h1>
+      <span class="gold-line"></span>
+      <p class="hero__sub" style="margin-top:0.8rem;">We welcome your enquiry.</p>
+    </div>
+  </section>
+
+  <!-- Enquire Layout -->
+  <div class="enquire-layout">
+
+    <!-- Left: Contact Info -->
+    <div class="contact-info fade-in">
+      <span class="gold-line gold-line--left"></span>
+      <h3>Get in Touch</h3>
+      <p>
+        Whether you are planning a visit, an event, or simply wish to learn more about The Fulbari Resort &amp; Spa, our team will respond to your enquiry within 24 hours.
+      </p>
+
+      <div class="contact-detail">
+        <span class="contact-detail__icon">&#9679;</span> <div class="contact-detail__text">
+          Chindedanda (Nirmal Pokhari)<br>
+          Pokhara, Kaski, Nepal
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <span class="contact-detail__icon">&#9743;</span> <div class="contact-detail__text">
+          <a href="tel:+97714461918">+977-1-446 1918</a><br>
+          <a href="tel:+97714462005">+977-1-446 2005</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <span class="contact-detail__icon">&#9993;</span>
+        <div class="contact-detail__text">
+          <a href="mailto:resv@fulbari.com.np">resv@fulbari.com.np</a><br>
+          <a href="mailto:fom@fulbari.com.np">fom@fulbari.com.np</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <span class="contact-detail__icon">&#9675;</span>
+        <div class="contact-detail__text">
+          Kathmandu Office<br>
+          <a href="tel:+97714462005">+977-1-446 2005</a>
+        </div>
+      </div>
+
+      <div style="margin-top:3rem; padding-top:2rem; border-top:1px solid rgba(201,168,76,0.15);">
+        <p style="font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:#C9A84C; margin-bottom:1rem;">Enquiries Welcome For</p>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.7rem;">
+          <li style="font-size:0.88rem; color:#a89880;">Accommodation &amp; Reservations</li>
+          <li style="font-size:0.88rem; color:#a89880;">Weddings &amp; Private Celebrations</li>
+          <li style="font-size:0.88rem; color:#a89880;">Corporate Events &amp; Conferences</li>
+          <li style="font-size:0.88rem; color:#a89880;">Golf &amp; Spa Packages</li>
+          <li style="font-size:0.88rem; color:#a89880;">Media &amp; Press</li>
+          <li style="font-size:0.88rem; color:#a89880;">Investment &amp; Partnerships</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="fade-in fade-in--delay-1">
+      <span class="gold-line gold-line--left"></span>
+      <h3 style="color:#F5F0E8; font-size:2rem; margin-bottom:2rem;">Send an Enquiry</h3>
+      <form class="enquire-form" action="mailto:resv@fulbari.com.np" method="POST" enctype="text/plain">
+
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required placeholder="your@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900">
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country</label>
+          <input type="text" id="country" name="country" placeholder="Country of residence">
+        </div>
+
+        <div class="form-group">
+          <label for="enquiry">Nature of Enquiry</label>
+          <select id="enquiry" name="enquiry">
+            <option value="" disabled selected>Please select</option>
+            <option value="General Enquiry">General Enquiry</option>
+            <option value="Reservation Interest">Reservation Interest</option>
+            <option value="Events & Weddings">Events &amp; Weddings</option>
+            <option value="Business & Conferences">Business &amp; Conferences</option>
+            <option value="Media & Press">Media &amp; Press</option>
+            <option value="Investment & Partnerships">Investment &amp; Partnerships</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Please share any details that will help us assist you..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--full">Send Enquiry</button>
+
+        <p style="font-size:0.75rem; color:rgba(168,152,128,0.6); text-align:center; margin-top:1rem;">
+          Your enquiry will be directed to resv@fulbari.com.np. We aim to respond within 24 hours.
+        </p>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <img class="footer__logo" src="Fulbari_Resort_Photos/Logo_3.jpg" alt="The Fulbari Resort & Spa">
+    <p class="footer__tagline">Nepal&rsquo;s Only Deluxe 5-Star Resort</p>
+    <div class="footer__divider"></div>
+    <ul class="footer__nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+      <li><a href="dining.html">Dining</a></li>
+      <li><a href="spa.html">Spa &amp; Wellness</a></li>
+      <li><a href="golf.html">Golf &amp; Activities</a></li>
+      <li><a href="resort.html">The Resort</a></li>
+      <li><a href="enquire.html">Enquire</a></li>
+    </ul>
+    <div class="footer__divider"></div>
+    <div class="footer__contact">
+      <p><a href="mailto:resv@fulbari.com.np">resv@fulbari.com.np</a></p>
+      <p><a href="tel:+97714461918">+977-1-446 1918</a></p>
+      <p>Chindedanda (Nirmal Pokhari), Pokhara, Nepal</p>
+    </div>
+    <p class="footer__copy">&copy; The Fulbari Resort &amp; Spa. All rights reserved.</p>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
+
